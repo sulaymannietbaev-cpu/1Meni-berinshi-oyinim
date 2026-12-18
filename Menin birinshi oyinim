@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Top Oyini</title>
+<style>
+body {
+ background: #101827;
+ color: white;
+ text-align: center;
+ font-family: Arial;
+}
+h1 { color: lime; }
+button {
+ background: lime;
+ padding: 20px;
+ border: none;
+ border-radius: 15px;
+ font-size: 25px;
+}
+</style>
+</head>
+<body>
+
+<h1>⚽ TOP OYINI</h1>
+<h2>Upay: <span id="score">0</span></h2>
+
+<button onclick="play()">TOPTI BAS!</button>
+
+<script>
+let score = 0;
+function play() {
+ score++;
+ document.getElementById("score").innerHTML = score;
+}
+</script>
+
+</body>
+</html>
